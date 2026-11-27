@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  synthetic-monitoring-agent:
+    image: grafana/synthetic-monitoring-agent:latest
+    container_name: grafana-private-probe
+    restart: unless-stopped
+    environment:
+      - API_SERVER_ADDRESS=synthetic-monitoring-grpc.grafana.net:443
+      - API_TOKEN=${SM_PROBE_TOKEN}
+      - VERBOSE=true
