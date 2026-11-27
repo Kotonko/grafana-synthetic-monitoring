@@ -33,3 +33,14 @@ This project implements black-box synthetic monitoring using **Grafana Cloud Syn
 
 ## Proactive Alerting
 Configured Grafana Alerting threshold rules on both checks to trigger if **at least 1 of 20 probe executions fail within a 5-minute window**, preventing transient single-packet drops from causing alert fatigue while catching genuine regional or global outages immediately.
+
+## Visual Verification & Dashboard Evidence
+
+### 1. Active Synthetic Checks Overview (HTTP & DNS)
+![Active Synthetic Checks Overview](screenshots/01-grafana-evidence.png)
+
+### 2. HTTP Uptime, Reachability, Latency & SSL Expiry Dashboard
+![HTTP Uptime Dashboard Metrics](screenshots/02-grafana-evidence.png)
+
+### 3. Multi-Region Geographic Probe Locations Breakdown
+![Geographic Probe Locations](screenshots/03-grafana-evidence.png)
